@@ -1,14 +1,24 @@
 <!DOCTYPE html>
 <html lang="el">
 <head>
-  <link rel="icon" type="image/png" href="img/favico/favico.png">
+    <link rel="icon" type="image/png" href="img/favico/favico.png">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ExtremeServicePc | Η "Εντατική" της Τεχνολογίας</title>
+    <title>ExtremeServicePc Φλώρινα | Service Υπολογιστών, Laptop & Κινητών - Η "Εντατική" της Τεχνολογίας</title>
 
-    <meta name="description" content="ExtremeServicePc στη Φλώρινα. Η 'Εντατική' της Τεχνολογίας υπό την διεύθυνση του Γεωργίου Κερτσάνη, Τομεάρχη Ψηφιακής Διακυβέρνησης & Καινοτομίας. Εξειδικευμένο service laptop, pc, iPhone, και δίκτυα.">
-    <meta name="keywords" content="episkevi laptop florina, service pc florina, επισκευή υπολογιστών φλώρινα, iphone service florina, extreme service pc, viber florina, Γεώργιος Κερτσανής, Τομεάρχης Ψηφιακής Διακυβέρνησης, Καινοτομία, ΒΙΠΕ Φλώρινας, Απολιγνιτοποίηση">
+    <meta name="description" content="ExtremeServicePc στη Φλώρινα (Καστρισιανάκη 20). Η 'Εντατική' της Τεχνολογίας από το 2001 υπό τη διεύθυνση του Γεωργίου Κερτσάνη. Εξειδικευμένο service laptop, PC, Mac, iPhone, Android και δικτύων.">
+    <meta name="keywords" content="επισκευή υπολογιστών φλώρινα, service laptop φλώρινα, service pc φλώρινα, επισκευή iphone φλώρινα, επισκευή κινητών φλώρινα, format pc φλώρινα, επισκευή μητρικής πλακέτας, ExtremeServicePc, Γεώργιος Κερτσανής">
     <meta name="author" content="Γεώργιος Κερτσανής">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://extremeservicepc.gr/">
+
+    <!-- Open Graph για καθαρή προεπισκόπηση σε Viber, WhatsApp, Messenger & Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="el_GR">
+    <meta property="og:site_name" content="ExtremeServicePc Φλώρινα">
+    <meta property="og:title" content="ExtremeServicePc Φλώρινα | Η 'Εντατική' της Τεχνολογίας">
+    <meta property="og:description" content="Εξειδικευμένο εργαστήριο επισκευών υπολογιστών, laptop, Mac, iPhone, Android & δικτύων στη Φλώρινα από το 2001. Καστρισιανάκη 20.">
+    <meta property="og:url" content="https://extremeservicepc.gr/">
 
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
@@ -37,6 +47,18 @@
             scroll-behavior: smooth;
             overflow-x: hidden;
             font-size: 15px;
+            -webkit-user-select: none;
+            user-select: none;
+        }
+
+        input, textarea {
+            -webkit-user-select: text;
+            user-select: text;
+        }
+
+        img {
+            -webkit-touch-callout: none;
+            -webkit-user-drag: none;
         }
 
         ::-webkit-scrollbar { width: 10px; }
@@ -50,6 +72,7 @@
             width: 100%;
             background: rgba(0, 0, 0, 0.85);
             backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
             padding: 10px 0;
             display: flex;
             justify-content: center;
@@ -58,12 +81,12 @@
             border-bottom: 1px solid var(--glass-border);
         }
 
-        .navbar-links { display: flex; gap: 20px; }
+        .navbar-links { display: flex; gap: 18px; flex-wrap: wrap; justify-content: center; padding: 0 10px; }
         .nav-item {
             color: white;
             text-decoration: none;
             font-family: 'Montserrat', sans-serif;
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             font-weight: 700;
             text-transform: uppercase;
             letter-spacing: 1px;
@@ -125,7 +148,7 @@
         .section-title span { color: var(--blue); position: relative; }
 
         .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
-        .s-card { background: var(--card-bg); padding: 30px 25px; border-radius: 18px; border: 1px solid var(--glass-border); transition: 0.4s; backdrop-filter: blur(5px); display: flex; flex-direction: column; align-items: center; text-align: center;}
+        .s-card { background: var(--card-bg); padding: 30px 25px; border-radius: 18px; border: 1px solid var(--glass-border); transition: 0.4s; backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); display: flex; flex-direction: column; align-items: center; text-align: center;}
         .s-card:hover { transform: translateY(-8px); border-color: var(--blue); }
         .s-card i { font-size: 2.5rem; background: linear-gradient(45deg, var(--blue), #00d4ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 15px; display: inline-block; }
         .s-card h3 { font-family: Montserrat, sans-serif; font-size: 1.1rem; margin-bottom: 8px;}
@@ -142,6 +165,16 @@
         .review-item p { font-style: italic; color: #eee;}
         .review-item i { color: gold; font-size: 0.8rem; margin-bottom: 10px;}
 
+        /* FAQ Accordion στο ίδιο dark-glass στυλ */
+        .faq-list { max-width: 800px; margin: auto; display: flex; flex-direction: column; gap: 12px; }
+        .faq-item { background: var(--card-bg); border: 1px solid var(--glass-border); border-radius: 14px; padding: 18px 22px; transition: 0.3s; }
+        .faq-item[open] { border-color: var(--blue); }
+        .faq-item summary { font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 0.95rem; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; color: white; }
+        .faq-item summary::-webkit-details-marker { display: none; }
+        .faq-item summary i { color: var(--blue); transition: transform 0.3s; }
+        .faq-item[open] summary i { transform: rotate(180deg); }
+        .faq-item p { margin-top: 12px; color: var(--gray-text); font-size: 0.9rem; font-weight: 300; line-height: 1.6; }
+
         .form-box { background: linear-gradient(145deg, #111, #080808); padding: 30px; border-radius: 20px; max-width: 650px; margin: auto; border: 1px solid var(--glass-border); }
         .form-box p { text-align: center; margin-bottom: 20px; color: var(--gray-text); font-size: 0.9rem; }
         .form-box input, .form-box textarea { width: 100%; padding: 12px; background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); color: white; border-radius: 10px; outline: none; transition: 0.3s; margin-bottom: 10px; font-size: 0.9rem; }
@@ -154,29 +187,84 @@
         footer h2 { color: var(--blue); margin-bottom: 15px; font-family: 'Montserrat'; font-size: 1.5rem;}
         footer .contact-info { margin-bottom: 15px; display: flex; flex-direction: column; align-items: center; gap: 8px;}
         footer p { font-weight: 300;}
+        .footer-seo-text { max-width: 760px; margin: 20px auto 0; font-size: 0.82rem; color: #888; line-height: 1.6; }
 
-        .copyright { margin-top: 40px; font-size: 0.8rem; opacity: 0.5; }
-        .dev-by { opacity: 0.7; margin-top: 35px; font-size: 0.85rem; display: block; padding-bottom: 10px; }
+        .copyright { margin-top: 30px; font-size: 0.8rem; opacity: 0.5; }
+        .dev-by { opacity: 0.7; margin-top: 25px; font-size: 0.85rem; display: block; padding-bottom: 10px; }
         .dev-by span { color: var(--blue); font-weight: 700; }
     </style>
 
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
+      "@type": "ComputerRepair",
       "name": "ExtremeServicePc",
-      "description": "Η 'Εντατική' της Τεχνολογίας στη Φλώρινα. Εξειδικευμένο service και λύσεις δικτύων.",
+      "alternateName": "Η Εντατική της Τεχνολογίας",
+      "description": "Η 'Εντατική' της Τεχνολογίας στη Φλώρινα. Εξειδικευμένο εργαστήριο επισκευών laptop, PC, Mac, iPhone, Android και λύσεων δικτύων από το 2001.",
+      "url": "https://extremeservicepc.gr/",
+      "telephone": "+306947985322",
+      "email": "extremepc@otenet.gr",
+      "foundingDate": "2001",
       "founder": {
         "@type": "Person",
         "name": "Γεώργιος Κερτσανής",
-        "jobTitle": "Τομεάρχης Ψηφιακής Διακυβέρνησης, Κυβερνοασφάλειας & Καινοτομίας"
+        "jobTitle": "Τεχνικός Ηλεκτρονικών Υπολογιστών, Κινητών & Δικτύων"
       },
       "address": {
         "@type": "PostalAddress",
+        "streetAddress": "Καστρισιανάκη 20",
         "addressLocality": "Φλώρινα",
         "addressRegion": "Δυτική Μακεδονία",
+        "postalCode": "53100",
         "addressCountry": "GR"
+      },
+      "areaServed": "Φλώρινα",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "3"
       }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Πόσο χρόνο διαρκεί η αλλαγή οθόνης ή μπαταρίας σε iPhone και Android στη Φλώρινα;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Στο εργαστήριο ExtremeServicePc στη Φλώρινα (Καστρισιανάκη 20), οι περισσότερες αλλαγές οθόνης, μπαταρίας και θύρας φόρτισης σε iPhone, Samsung, Xiaomi και Huawei ολοκληρώνονται αυθημερόν ή εντός 24 ωρών, εφόσον υπάρχει άμεση διαθεσιμότητα ανταλλακτικού."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Αναλαμβάνετε επισκευή μητρικής πλακέτας σε laptop και κινητά που θεωρούνται ανεπανόρθωτα;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ναι. Με εξειδικευμένο εξοπλισμό μικροηλεκτρονικής από το 2001, αναλαμβάνουμε επισκευές μητρικής πλακέτας (reballing, αλλαγή chip/IC, βραχυκυκλώματα, υγρασία) σε laptop, MacBook, σταθερούς υπολογιστές και κινητά."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Γίνεται έλεγχος και εκτίμηση κόστους πριν την επισκευή υπολογιστή ή laptop;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Πραγματοποιείται πλήρης τεχνικός έλεγχος της συσκευής και ενημερώνεστε αναλυτικά για τη βλάβη και το ακριβές κόστος πριν προχωρήσουμε σε οποιαδήποτε εργασία."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Μπορώ να αναβαθμίσω το παλιό μου laptop ή PC με δίσκο SSD και μνήμη RAM;",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Φυσικά. Αναλαμβάνουμε αναβαθμίσεις NVMe/SATA SSD και RAM, καθαρισμό συστήματος ψύξης, αλλαγή θερμοαγώγιμης πάστας και μεταφορά των αρχείων σας χωρίς απώλεια δεδομένων."
+          }
+        }
+      ]
     }
     </script>
 </head>
@@ -188,13 +276,14 @@
             <a href="#services" class="nav-item">Επισκευές</a>
             <a href="#gallery" class="nav-item">Εργαστήριο</a>
             <a href="#reviews" class="nav-item">Κριτικές</a>
-            <a href="#contact" class="nav-item">Repair</a>
+            <a href="#faq" class="nav-item">Ερωτήσεις</a>
+            <a href="#contact" class="nav-item">Επισκευή</a>
         </div>
     </nav>
 
     <header class="hero" id="home">
         <h1>Extreme<br>ServicePc</h1>
-        <p>Η "Εντατική" της Τεχνολογίας.<br>Εξειδικευμένο εργαστήριο επισκευών από το 2001.<br>Εκεί που οι άλλοι σταματούν, εμείς ξεκινάμε.</p>
+        <p>Η "Εντατική" της Τεχνολογίας στη Φλώρινα.<br>Εξειδικευμένο εργαστήριο επισκευών από το 2001.<br>Εκεί που οι άλλοι σταματούν, εμείς ξεκινάμε.</p>
         <div class="btn-group">
             <a href="tel:+306947985322" class="btn btn-orange"><i class="fas fa-phone"></i> ΚΛΗΣΗ</a>
             <a href="https://wa.me/306947985322" target="_blank" class="btn btn-whatsapp"><i class="fab fa-whatsapp"></i> WHATSAPP</a>
@@ -204,7 +293,7 @@
             <a href="#contact" class="btn btn-blue"><i class="fas fa-tools"></i> ΑΙΤΗΜΑ ΕΠΙΣΚΕΥΗΣ</a>
 
             <a href="mailto:extremepc@otenet.gr" class="btn btn-outline"><i class="fas fa-envelope"></i> EMAIL</a>
-            <a href="https://www.google.com/maps/dir//Καστρισιανάκη+16,+Φλώρινα+531+00" target="_blank" class="btn btn-outline"><i class="fas fa-map-marker-alt"></i> ΟΔΗΓΙΕΣ</a>
+            <a href="https://www.google.com/maps/dir//Καστρισιανάκη+20,+Φλώρινα+531+00" target="_blank" class="btn btn-outline"><i class="fas fa-map-marker-alt"></i> ΟΔΗΓΙΕΣ</a>
         </div>
     </header>
 
@@ -231,25 +320,25 @@
         <h2 class="section-title">Το <span>Εργαστήριο</span> μας</h2>
         <div class="gallery">
             <div class="s-card" style="padding: 15px;">
-                <img onerror="this.style.display='none'" src="img/mobiles/1.webp?v=3" alt="Service Κινητών από τον Γεώργιο Κερτσάνη" class="g-img">
+                <img onerror="this.style.display='none'" src="img/mobiles/1.webp?v=3" alt="Service Κινητών iPhone & Android - ExtremeServicePc Φλώρινα" class="g-img">
                 <h3 style="font-size: 1rem; margin-bottom: 10px;">Service Κινητών</h3>
-                <a href="iphone-repair.html" class="btn btn-blue gallery-link">ΔΕΣ ΤΗ GALLERY</a>
+                <a href="iphone-repair.html" class="btn btn-blue gallery-link">ΦΩΤΟΓΡΑΦΙΕΣ ΕΡΓΑΣΤΗΡΙΟΥ</a>
             </div>
 
             <div class="s-card" style="padding: 15px;">
                 <img onerror="this.style.display='none'" src="img/laptops/1.webp?v=3" alt="Service Laptop & Mac - ExtremeServicePc Φλώρινα" class="g-img">
                 <h3 style="font-size: 1rem; margin-bottom: 10px;">Service Laptop & Mac</h3>
-                <a href="mac-service.html" class="btn btn-blue gallery-link">ΔΕΣ ΤΗ GALLERY</a>
+                <a href="mac-service.html" class="btn btn-blue gallery-link">ΦΩΤΟΓΡΑΦΙΕΣ ΕΡΓΑΣΤΗΡΙΟΥ</a>
             </div>
 
             <div class="s-card" style="padding: 15px;">
-                <img onerror="this.style.display='none'" src="img/gaming/1.webp?v=3" alt="Gaming PC Builds - Γεώργιος Κερτσανής Τομεάρχης Καινοτομίας" class="g-img">
+                <img onerror="this.style.display='none'" src="img/gaming/1.webp?v=3" alt="Custom Gaming PC Builds - ExtremeServicePc Φλώρινα" class="g-img">
                 <h3 style="font-size: 1rem; margin-bottom: 10px;">Gaming Builds</h3>
-                <a href="gaming-builds.html" class="btn btn-blue gallery-link">ΔΕΣ ΤΑ BUILDS</a>
+                <a href="gaming-builds.html" class="btn btn-blue gallery-link">ΔΕΣ ΤΑ GAMING BUILDS</a>
             </div>
 
             <div class="s-card" style="padding: 15px;">
-                <img onerror="this.style.display='none'" src="img/racks/1.webp?v=3" alt="Εγκατάσταση Δικτύων από τον Γεώργιο Κερτσάνη" class="g-img">
+                <img onerror="this.style.display='none'" src="img/racks/1.webp?v=3" alt="Εγκατάσταση & Τεχνική Υποστήριξη Δικτύων Φλώρινα" class="g-img">
                 <h3 style="font-size: 1rem; margin-bottom: 10px;">Δίκτυα</h3>
                 <a href="networks.html" class="btn btn-blue gallery-link">ΔΕΣ ΤΑ ΔΙΚΤΥΑ</a>
             </div>
@@ -265,8 +354,30 @@
         </div>
     </section>
 
-    <section id="contact" class="container" style="background: rgba(0,0,0,0.3);">
-        <h2 class="section-title">Request <span>Repair</span></h2>
+    <section id="faq" class="container" style="background: rgba(0,0,0,0.3);">
+        <h2 class="section-title">Συχνές <span>Ερωτήσεις</span></h2>
+        <div class="faq-list">
+            <details class="faq-item">
+                <summary>Πόσο χρόνο διαρκεί η αλλαγή οθόνης ή μπαταρίας σε iPhone και Android; <i class="fas fa-chevron-down"></i></summary>
+                <p>Στο εργαστήριο ExtremeServicePc στη Φλώρινα (Καστρισιανάκη 20), οι περισσότερες αλλαγές οθόνης, μπαταρίας και θύρας φόρτισης σε iPhone, Samsung, Xiaomi και Huawei ολοκληρώνονται αυθημερόν ή εντός 24 ωρών, εφόσον υπάρχει άμεση διαθεσιμότητα ανταλλακτικού.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Αναλαμβάνετε επισκευή μητρικής πλακέτας που θεωρείται «ανεπανόρθωτη»; <i class="fas fa-chevron-down"></i></summary>
+                <p>Ναι. Με εξειδικευμένο εξοπλισμό μικροηλεκτρονικής από το 2001, αναλαμβάνουμε επισκευές μητρικής πλακέτας (reballing, αλλαγή chip/IC, βραχυκυκλώματα, ζημιές από υγρά) σε laptop, MacBook, σταθερούς υπολογιστές και κινητά.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Γίνεται έλεγχος και εκτίμηση κόστους πριν την επισκευή; <i class="fas fa-chevron-down"></i></summary>
+                <p>Πραγματοποιείται πλήρης τεχνικός έλεγχος της συσκευής και ενημερώνεστε αναλυτικά για τη βλάβη και το ακριβές κόστος πριν προχωρήσουμε σε οποιαδήποτε εργασία.</p>
+            </details>
+            <details class="faq-item">
+                <summary>Μπορώ να αναβαθμίσω το παλιό μου laptop ή PC με δίσκο SSD και μνήμη RAM; <i class="fas fa-chevron-down"></i></summary>
+                <p>Φυσικά. Αναλαμβάνουμε αναβαθμίσεις NVMe/SATA SSD και RAM, εσωτερικό καθαρισμό συστήματος ψύξης, αλλαγή θερμοαγώγιμης πάστας και μεταφορά των αρχείων σας χωρίς απώλεια δεδομένων.</p>
+            </details>
+        </div>
+    </section>
+
+    <section id="contact" class="container">
+        <h2 class="section-title">Αίτημα <span>Επισκευής</span></h2>
         <div class="form-box">
             <p>Συμπληρώστε τα στοιχεία και θα σας ανοίξει αυτόματα η εφαρμογή των SMS.</p>
             <form id="smsForm">
@@ -280,19 +391,19 @@
     </section>
 
     <div class="map-section">
-        <iframe src="https://maps.google.com/maps?q=Kastrisianaki%2016,%20Florina&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        <iframe src="https://maps.google.com/maps?q=Kastrisianaki%2020,%20Florina&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
     </div>
 
     <footer>
         <h2>ExtremeServicePc</h2>
         <div class="contact-info">
-            <p><i class="fas fa-map-marker-alt" style="color:red;"></i> Καστρισιανάκη 16, Φλώρινα</p>
+            <p><i class="fas fa-map-marker-alt" style="color:red;"></i> Καστρισιανάκη 20, Φλώρινα</p>
             <p><i class="fas fa-phone" style="color:red;"></i> 694 798 5322</p>
         </div>
 
-        <div style="font-size: 1px; color: transparent; opacity: 0.01; pointer-events: none; margin: 0; padding: 0;">
-            episkevi laptop florina service pc florina iphone repair florina samsung xiaomi huawei antallaktika florina format pc fix computer florina kertsanis georgios otenet Γεώργιος Κερτσανής Τομεάρχης Ψηφιακής Διακυβέρνησης Κυβερνοασφάλειας Καινοτομίας Φλώρινα ΒΙΠΕ ψηφιακά κέντρα
-        </div>
+        <p class="footer-seo-text">
+            Το εργαστήριο <strong>ExtremeServicePc</strong> στη Φλώρινα (Καστρισιανάκη 20), υπό τη διεύθυνση του Γεωργίου Κερτσάνη, αναλαμβάνει από το 2001 εξειδικευμένες επισκευές laptop, σταθερών υπολογιστών (PC), Mac, service κινητών iPhone, Samsung, Xiaomi και Huawei, ανταλλακτικά, format PC, επισκευές μητρικής πλακέτας, custom gaming builds και εγκαταστάσεις δικτύων.
+        </p>
 
         <p class="copyright">© 2026 ExtremeServicePc Florina. Expert technicians since 2001.</p>
         <p class="dev-by">Design & Development by <span>Γεώργιος Κερτσανής</span></p>
@@ -319,29 +430,31 @@
             const text = `ExtremeServicePc Request:\nΌνομα: ${name}\nΤηλ: ${phone}\nΣυσκευή: ${device}\nΒλάβη: ${issue}`;
             window.location.href = "sms:+306947985322?body=" + encodeURIComponent(text);
         });
-    // Απενεργοποίηση δεξιού κλικ σε όλο το site
-  document.addEventListener('contextmenu', function(e) {
-    e.preventDefault();
-  });
 
-  // Απενεργοποίηση του drag & drop για τις φωτογραφίες
-  document.querySelectorAll('img').forEach(function(img) {
-    img.addEventListener('dragstart', function(e) {
-      e.preventDefault();
-    });
-  });
-	// Απενεργοποίηση επιλογής κειμένου
-  document.addEventListener('selectstart', function(e) {
-    e.preventDefault();
-  });
+        // Απενεργοποίηση δεξιού κλικ σε όλο το site
+        document.addEventListener('contextmenu', function(e) {
+            e.preventDefault();
+        });
 
-  // Μπλοκάρισμα Control+C, Control+U και Control+S
-  document.addEventListener('keydown', function(e) {
-    if (e.ctrlKey && (e.key === 'c' || e.key === 'u' || e.key === 's' || e.key === 'C' || e.key === 'U' || e.key === 'S')) {
-      e.preventDefault();
-    }
-  });
-	</script>
+        // Απενεργοποίηση του drag & drop για τις φωτογραφίες
+        document.querySelectorAll('img').forEach(function(img) {
+            img.addEventListener('dragstart', function(e) {
+                e.preventDefault();
+            });
+        });
+
+        // Απενεργοποίηση επιλογής κειμένου
+        document.addEventListener('selectstart', function(e) {
+            e.preventDefault();
+        });
+
+        // Μπλοκάρισμα Control+C, Control+U και Control+S
+        document.addEventListener('keydown', function(e) {
+            if (e.ctrlKey && (e.key === 'c' || e.key === 'u' || e.key === 's' || e.key === 'C' || e.key === 'U' || e.key === 'S')) {
+                e.preventDefault();
+            }
+        });
+    </script>
     <script src="//code.tidio.co/geqb5t7skqqz4lkud5ovz3culonitxv5.js" async></script>
 </body>
 </html>
